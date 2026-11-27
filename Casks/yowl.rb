@@ -1,6 +1,6 @@
 cask "yowl" do
-  version "1.3.2"
-  sha256 "ad3a817bfa1312eb5ba8e7d2512db2e61eecb9e12985358beb7e9acfb54146fb"
+  version "1.4.0"
+  sha256 "5f0ebbb560ecd7b18376040283adc13823c6f394157aa2f4a322ee45a6f330ca"
 
   url "https://github.com/nejcar20/yowl/releases/download/v#{version}/Yowl-#{version}.dmg"
   name "Yowl"
